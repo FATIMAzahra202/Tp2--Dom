@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Gestion des Produits</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Gestion des Produits</h2>
+
+  <div class="form-container">
+    <input type="text" id="nom" placeholder="Nom du produit">
+    <input type="number" id="prix" placeholder="Prix">
+    <input type="number" id="quantite" placeholder="Quantité">
+    <br>
+    <button onclick="ajouterElement()">Enregistrer</button>
+    <button class="annuler-btn" onclick="annuler()">Annuler</button>
+  </div>
+
+ 
+
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nom</th>
+        <th>Prix</th>
+        <th>Quantité</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <div id="total" class="total-box">
+    Total général : 0 DH
+  </div>
+  <script src="script.js"></script>
+
+</body>
+</html>
